@@ -28,7 +28,7 @@ coverage
 *.njsproj
 *.sln
 *.sw?
-
+*.iml
 package-lock.json
 yarn.lock
 
